@@ -11,3 +11,9 @@ __pycache__/
 # OS files
 .DS_Store
 Thumbs.db
+
+# VS Code editor settings
+.vscode/
+
+data/processed/churn_ingested.csv
+
